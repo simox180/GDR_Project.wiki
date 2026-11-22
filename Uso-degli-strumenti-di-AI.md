@@ -64,4 +64,4 @@ Utile anche per approfondire alcune API Java e verificare il comportamento del p
 
 [Idea del progetto](Idea-del-progetto) ·
 [Struttura del progetto](Struttura-del-progetto) ·
-[Torna alla Home](Home)
+[Torna alla Home](Home-Project-Index)
