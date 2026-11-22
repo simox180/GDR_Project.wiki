@@ -247,4 +247,4 @@ dei test e l’avvio dell’applicazione.
 
 [Idea del progetto](Idea-del-progetto) ·
 [Uso degli strumenti di AI](Uso-degli-strumenti-di-AI) ·
-[Torna alla Home](Home)
+[Torna alla Home](Home-Project-Index)
