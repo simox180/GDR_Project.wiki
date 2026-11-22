@@ -38,9 +38,9 @@ preparati le scene successive.
 Ogni scena presenta un’immagine, una descrizione e alcune scelte.
 Il giocatore può scegliere tra tre diverse tipologie di scelte:
 
-- Navigazione: raggiungere un’altra scena;
-- Raccolta: raccogliere oggetti;
-- Combattimento: avviare un combattimento con vari nemici.
+- `Navigazione`: raggiungere un’altra scena;
+- `Raccolta`: raccogliere oggetti;
+- `Combattimento`: avviare un combattimento con vari nemici.
 - (Successivamente potranno essere aggiunte altre tipologie
   come dialoghi o enigmi decifrabili)
 
@@ -68,9 +68,9 @@ permettere un comportamento mutevole, senza svilupparne uno più complesso.
 
 L’inventario contiene armi, armature e consumabili:
 
-- Arma: aggiunge attacco al personaggio;
-- Armatura: aggiunge difesa al personaggio;
-- Consumabile curativo: recupero della salute.
+- `Arma`: aggiunge attacco al personaggio;
+- `Armatura`: aggiunge difesa al personaggio;
+- `Consumabile curativo`: recupero della salute.
 
 È possibile cambiare equipaggiamento soltanto fuori dai combattimenti
 come forma di preparazione e strategia.
@@ -94,9 +94,9 @@ rispettando quanto possibile l'universo di LOTR. La musica, in egual modo,
 soprattutto per gli amanti della saga, che spero riconosceranno le tracce.
 
 Musica selezionata:
-1) Menù -> Rivendell (La Compagnia dell'Anello - Gran Burrone)
-2) Narrazione -> Khazad-dûm (La Compagnia dell'Anello - Miniere di Moria)
-3) Combattimento -> Uruk-hai Theme (La Compagnia dell'Anello - Isengard)
+1) `Menù` -> `Rivendell` (La Compagnia dell'Anello - Gran Burrone)
+2) `Narrazione` -> `Khazad-dûm` (La Compagnia dell'Anello - Miniere di Moria)
+3) `Combattimento` -> `Uruk-hai Theme` (La Compagnia dell'Anello - Isengard)
 
 Il giocatore può salvare la partita quando è vivo e non si trova
 in combattimento. Dal menu principale può poi riprenderla,
