@@ -106,4 +106,4 @@ i progressi andranno ovviamente persi.
 
 ---
 
-[Struttura del progetto](Struttura-del-progetto) · [Torna alla Home](Home)
+[Struttura del progetto](Struttura-del-progetto) · [Torna alla Home](Home-Project-Index)
